@@ -1,6 +1,6 @@
 When it comes to the uses of fenugreek extract, then you should know that the most of the people use fenugreek in their daily routine life, and they also use it as a food item. Fenugreek extract can provide you multiple health benefits, and you can use it in multiple ways to enjoy the best health benefits. If you have never used it before, and you have no idea how you can use it in your daily routine life, then we are going to provide you all the things that you need to know about using this amazing product. However, when it comes to purchasing the fenugreek extract, then you need to go through detailedresearch, and you will have to find something exceptionally good for yourself.
 
-https://prakritiherbals.files.wordpress.com/2012/03/fenugreek-seeds.jpg
+![](https://prakritiherbals.files.wordpress.com/2012/03/fenugreek-seeds.jpg)
 
 There are different products available in the market, and you need to pick the best one for yourself. Here, we have few things that you need to know to get it to full use.
 
