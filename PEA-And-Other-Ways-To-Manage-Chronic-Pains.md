@@ -1,0 +1,13 @@
+In medicine, pain should always be acknowledged because this may indicate a certain or specific condition. Sometimes, people are ignoring their pains due to the reason that we can manage it by diverting your attention because you can still continue your daily activities with the pain that you are experiencing. Diverting your attention is an effective way to deal with mild pain. You might wonder now if there are levels of pain. Yes, there is and medical personnel call it the ‘pain scale’. In pain scale, this is their way on finding out whether you are in mild, moderate, and severe pain.
+
+<img class="aligncenter" src="http://cdn.neoscriber.org/cdn/serve//ca/88/ca88624080ead14c2b663fd44422b8efd58f58e3/796%20TagPic.jpg" alt="796 TagPic.jpg (350×263)" />
+
+The ability to control pain, or at least suppress the feeling of pain, is probably one of the rarest forms of human aptitudes. Not all of us can endure pain. Moreover, each one of us has varying levels of pain tolerance. But the ability to endure pain is important as a survival mechanism. It is also important in the medical science or as part of the healing process. All creatures have the natural inclination to resist or bear pain as part of their inherent means for survival
+
+<strong>Divert and Take Medication</strong>
+
+The pain is scaled from 1 to 10 as 1 being the mildest or no pain at all and 10 is the severe pain. Moreover, 1-3 is mild pain, 4-6 is moderate pain, and 7-10 is severe pain. When a person experiences moderate to severe pain, physicians will prescribe painkillers because diverting your attention will not be effective anymore. Moderate and severe pains are the pain that usually hinders the person to do their normal routine because single move can make them feel the pain. On the other hand, people have different ways on dealing with their physical pains. Some want to just lie down when in pain, others are trying to just work and have some physical activities while others are still try to divert their attention by watching movies, doing their garden, reading some magazines, talking to their friends, and even drinking some beer or wine.
+
+<strong>Information about PEA</strong>
+
+On the other hand, the website <a href="http://palmitoylethanolamideblog.com">palmitoylethanolamideblog.com</a> offers information about palmitoylethanolamide or PEA and its efficacy in treating chronic pains.Indeed, people are unique in different ways because we are dealing our pains differently. But as long as it will not make you stop your work you can still divert your attention because you do not have to drink anything. But if the pain is unbearable, take medication to relieve you from it because you should not suffer that much.
